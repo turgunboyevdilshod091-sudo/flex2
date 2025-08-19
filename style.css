@@ -1,0 +1,140 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.megabox{
+    width: 1440px;
+    height: 1024px;
+    padding: 85px 180px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.bigbox1{
+    width: 240px;
+    height: 240px;
+    display: flex;
+    gap: 20px;
+    background: #995DB5;
+    border-radius: 15px;
+    padding: 8px;
+}
+.box{
+    background-color: rgb(231, 153, 9);
+    width: 50px;
+    height: 50px;
+    border: 1px solid #000000;
+    border-radius: 10px;
+}
+.bigbox2{
+    width: 240px;
+    height: 240px;
+    display: flex;
+    gap: 20px;
+    background: #995DB5;
+    border-radius: 15px;
+    padding: 8px;
+    flex-direction: column;
+}
+.bigbox3{
+    width: 240px;
+    height: 240px;
+    display: flex;
+    gap: 20px;
+    background: #995DB5;
+    border-radius: 15px;
+    padding: 8px;
+    flex-wrap: wrap;
+    align-content: flex-start;
+}
+.bigbox4{
+    width: 240px;
+    height: 240px;
+    display: flex;
+    gap: 20px;
+    background: #995DB5;
+    border-radius: 15px;
+    padding: 8px;
+    justify-content: space-around;
+}
+.bigbox5{
+    width: 240px;
+    height: 240px;
+    display: flex;
+    gap: 20px;
+    background: #995DB5;
+    border-radius: 15px;
+    padding: 8px;
+}
+.bigbox6{
+    width: 240px;
+    height: 240px;
+    display: flex;
+    gap: 20px;
+    background: #995DB5;
+    border-radius: 15px;
+    padding: 8px;
+    justify-content: end;
+}
+.bigbox7{
+    width: 240px;
+    height: 240px;
+    display: flex;
+    gap: 20px;
+    background: #995DB5;
+    border-radius: 15px;
+    padding: 8px;
+    justify-content: space-evenly;
+}
+.bigbox8{
+    width: 240px;
+    height: 240px;
+    display: flex;
+    gap: 20px;
+    background: #995DB5;
+    border-radius: 15px;
+    padding: 8px;
+    justify-content: space-between;
+}
+.bigbox9{
+    width: 240px;
+    height: 240px;
+    display: flex;
+    gap: 20px;
+    background: #995DB5;
+    border-radius: 15px;
+    padding: 8px;
+}
+.bigbox10{
+    width: 240px;
+    height: 240px;
+    display: flex;
+    gap: 20px;
+    background: #995DB5;
+    border-radius: 15px;
+    padding: 8px;
+    flex-wrap: wrap-reverse;
+}
+.bigbox11{
+    width: 240px;
+    height: 240px;
+    display: flex;
+    gap: 20px;
+    background: #995DB5;
+    border-radius: 15px;
+    padding: 8px;
+    align-items: center;
+}
+.bigbox12{
+    width: 240px;
+    height: 240px;
+    display: flex;
+    gap: 20px;
+    background: #995DB5;
+    border-radius: 15px;
+    padding: 8px;
+    justify-content: space-around       ;
+}
+
